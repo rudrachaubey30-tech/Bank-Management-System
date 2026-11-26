@@ -1,0 +1,8 @@
+# Compiled binaries
+bank
+bank.exe
+*.o
+*.out
+
+# Runtime data (contains account records)
+accounts.txt
